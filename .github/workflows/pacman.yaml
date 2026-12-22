@@ -1,4 +1,4 @@
-name: Generate Pac-Man arcade
+name: Generate contribution arcade
 
 on:
   schedule:
@@ -32,8 +32,8 @@ jobs:
           github_token: ${{ secrets.STATS_TOKEN || github.token }}
           # PAT so private contribution activity can be included.
           # Set the STATS_TOKEN secret (read-only PAT) to include private contributions.
-          # Pac-Man is the hero; the other three are collapsible in the README.
-          games: pacman,breakout,galaga,tetris
+          # Pac-Man is the hero; the other seven are collapsible in the README.
+          games: pacman,breakout,galaga,tetris,snake,bomberman,minesweeper,puzzle-bobble
           player_style: opportunistic
           hide_month_labels: "false"
 
